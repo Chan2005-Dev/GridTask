@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Grid Layout</title>
+
+    <style>
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 10px;
+            text-align: center;
+            color: white;
+        }
+
+        .grid div {
+            padding: 30px;
+        }
+
+        .header { background: steelblue; }
+        .nav { background: teal; }
+        .article { background: orange; }
+        .ads { background: purple; }
+        .footer { background: brown; }
+
+        /* First Layout */
+
+        .grid1 {
+            grid-template-areas:
+                "header header header"
+                "nav article article"
+                "ads article article"
+                "footer footer footer";
+        }
+
+        .grid1 .header { grid-area: header; }
+        .grid1 .nav { grid-area: nav; }
+        .grid1 .article { grid-area: article; }
+        .grid1 .ads { grid-area: ads; }
+        .grid1 .footer { grid-area: footer; }
+
+        /* Second Layout */
+
+        .grid2 {
+            grid-template-areas:
+                "nav header header"
+                "nav article article"
+                "nav footer footer";
+        }
+
+        .grid2 .nav { grid-area: nav; }
+        .grid2 .header { grid-area: header; }
+        .grid2 .article { grid-area: article; }
+        .grid2 .footer { grid-area: footer; }
+
+    </style>
+</head>
+
+<body>
+
+    <h2>First Grid Layout</h2>
+
+    <div class="grid1">
+        <div class="header">HEADER</div>
+        <div class="nav">NAV</div>
+        <div class="article">ARTICLE</div>
+        <div class="ads">ADS</div>
+        <div class="footer">FOOTER</div>
+    </div>
+
+    <h2>Second Grid Layout</h2>
+
+    <div class="grid2">
+        <div class="nav">NAV</div>
+        <div class="header">HEADER</div>
+        <div class="article">ARTICLE</div>
+        <div class="footer">FOOTER</div>
+    </div>
+
+</body>
+</html>
